@@ -4,7 +4,7 @@
 
 ### Mobile App Developer | Backend Engineer | Tech Enthusiast | Lifelong Learner
 
-*"Designing with whispers of the heart and coding by the light of the stars—sculpting a universe where steady logic meets a pixel-perfect dream."*🌙☁️
+*"Designing with whispers of the heart and coding by the light of the stars—sculpting a universe where steady logic meets a pixel-perfect dream."* 🌙☁️
 
 ---
 
